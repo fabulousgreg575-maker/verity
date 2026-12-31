@@ -1,0 +1,12 @@
+{
+  "name": "VERITY",
+  "short_name": "VERITY",
+  "description": "Still waters, restored rest. A real verse for your exact situation.",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "start_url": ".",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "533x800", "type": "image/png", "purpose": "any" }
+  ]
+}
